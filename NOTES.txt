@@ -1,0 +1,29 @@
+WEEKLY LEARNING : EMBBEDING MODEL 
+LEARNING : Document structure 
+IMPORTANT : Data ingestion pipeLine
+
+
+TIME 1 : 
+Manual Documnent creation and push context into other directories/pull from there and use them for data extraction
+I will teach using txt,pdf  learning : do it with csv,excel,other extension
+Langchain document loader and landchain_community - TextLoader (UTF-8) ( advantage : It can develop it's own metadata)
+Directory Loading from langchain and langchain community 
+
+TIME 2 : 
+Chunks => First concept we have learning for LLM
+Text Splitter >> Recursive char text Splitter
+DATA ingestion 
+
+TIME 3 : 
+chromaDB
+uuid 
+sklearn
+
+TIME 4 : 
+numpy (adequate)
+sentence transformer (open source model)
+
+
+
+
+
